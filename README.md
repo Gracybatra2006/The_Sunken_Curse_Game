@@ -1,5 +1,3 @@
-# The_Sunken_Curse
-Some secrets were never meant to be discovered. Dive into the forgotten depths of the ocean, uncover ancient mysteries, and face the deadly curse lurking in the darkness. Dare to explore, fight to survive, and escape before the ocean claims you forever...
 # 🌊 THE SUNKEN CURSE
 
 ### Recover the Treasure. Escape the Deep.
