@@ -1,4 +1,4 @@
-# 🌊 THE SUNKEN CURSE
+# THE SUNKEN CURSE
 
 ### Recover the Treasure. Escape the Deep.
 
@@ -10,7 +10,7 @@ With limited oxygen, dangerous encounters, mysterious obstacles, and a relentles
 **Dare to dive. Fight to survive. Escape the curse.**
 
 
-## 🎮 Game Overview
+## Game Overview
 
 The adventure begins with a helicopter journey over a remote ocean location. After jumping and deploying a parachute, the player plunges into the ocean and begins an underwater expedition.
 
@@ -29,7 +29,7 @@ But the treasure is not unguarded. An ancient underwater Guardian protects the s
 - Return to the escape point safely.
 
 
-## ✨ Key Features
+## Key Features
 
 - **Cinematic Introduction:** Helicopter sequence, parachute descent, and underwater entry.
 - **3D Underwater Exploration:** First-person swimming with vertical movement.
@@ -39,7 +39,7 @@ But the treasure is not unguarded. An ancient underwater Guardian protects the s
 - **Survival Challenges:** Navigate dangerous underwater areas while managing resources.
 - **Immersive Environment:** Underwater atmosphere with visual and environmental effects.
 
-## 👾 Guardian AI – Finite State Machine
+## Guardian AI – Finite State Machine
 
 The Guardian is an ancient supernatural creature protecting the legendary treasure.
 
@@ -56,7 +56,7 @@ Its behaviour is controlled through a Finite State Machine (FSM), allowing it to
 
 This system creates a challenging survival experience where players must use awareness and strategy to avoid the Guardian.
 
-## 🫧 Survival Mechanics
+## Survival Mechanics
 
 **Oxygen System**
 - Oxygen decreases during underwater exploration.
@@ -69,7 +69,7 @@ This system creates a challenging survival experience where players must use awa
 - Health decreases due to enemy attacks and oxygen depletion.
 - Reaching zero health results in defeat.
 
-## 🗺️ Game Environment
+## Game Environment
 
 The underwater world features interconnected exploration areas:
 
@@ -81,7 +81,7 @@ The underwater world features interconnected exploration areas:
 6. Treasure Chamber
 7. Escape Route
 
-## 🕹️ Game Controls
+## Game Controls
 
 | Key | Action |
 |---|---|
@@ -94,7 +94,7 @@ The underwater world features interconnected exploration areas:
 | Esc | Pause Menu |
 | Enter | Confirm / Restart |
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -104,7 +104,7 @@ The underwater world features interconnected exploration areas:
 | Finite State Machine | Guardian AI |
 | Windows | Target Platform |
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 TheSunkenCurse/
@@ -116,7 +116,7 @@ TheSunkenCurse/
 └── README.md
 ```
 
-## 💻 Installation & Setup
+##  Installation & Setup
 
 ### Requirements
 - Windows PC
@@ -144,7 +144,7 @@ A standalone Windows build can be generated through Unity's Build Profiles.
 
 A downloadable Windows release can be added to the GitHub Releases section once the executable and its supporting files have been packaged.
 
-## 📸 Game Screenshots
+## Game Screenshots
 
 Gameplay screenshots and previews will be added here.
 
@@ -156,7 +156,7 @@ Suggested screenshots:
 - Treasure Chamber
 - Victory Screen
 
-## 🚀 Future Improvements
+## Future Improvements
 
 - Enhanced underwater animations and visual effects.
 - Improved Guardian AI behaviour.
@@ -165,7 +165,7 @@ Suggested screenshots:
 - Additional interactive objects and collectibles.
 - Gameplay and performance optimization.
 
-## 👥 Development Team
+## Development Team
 
 Developed collaboratively by:
 
@@ -175,7 +175,7 @@ Developed collaboratively by:
 | Gracy |
 | Krishiv Sharma |
 
-## 📌 Project Information
+## Project Information
 
 | Category | Details |
 |---|---|
@@ -190,7 +190,6 @@ Developed collaboratively by:
 | Development Status | Playable Prototype |
 | Team Size | 3 Members |
 
----
 
 ### Enter the Depths. Uncover the Forgotten. Escape the Curse.
 
