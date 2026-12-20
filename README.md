@@ -2,17 +2,11 @@
 
 ### Recover the Treasure. Escape the Deep.
 
-
 **The Sunken Curse** is a single-player, first-person 3D underwater pirate adventure and survival game developed using **Unity 6 and C#**. Dive into the depths of a forgotten ocean, explore a mysterious sunken pirate ship, uncover hidden secrets, and recover a legendary treasure guarded by an ancient supernatural creature.
 
 With limited oxygen, dangerous encounters, mysterious obstacles, and a relentless Guardian, every decision determines whether you escape with the treasure or become another lost soul beneath the waves.
 
-**Dare to dive. Fight to survive. Escape the curse.**
-
-
 ## Game Overview
-
-The adventure begins with a helicopter journey over a remote ocean location. After jumping and deploying a parachute, the player plunges into the ocean and begins an underwater expedition.
 
 The mission is to explore a forgotten pirate shipwreck, collect essential supplies, discover hidden clues, overcome obstacles, and retrieve the legendary treasure.
 
@@ -28,10 +22,8 @@ But the treasure is not unguarded. An ancient underwater Guardian protects the s
 - Recover the legendary treasure.
 - Return to the escape point safely.
 
-
 ## Key Features
 
-- **Cinematic Introduction:** Helicopter sequence, parachute descent, and underwater entry.
 - **3D Underwater Exploration:** First-person swimming with vertical movement.
 - **Oxygen & Health System:** Manage survival resources during exploration.
 - **Guardian AI:** Finite State Machine (FSM)-based enemy behaviour.
@@ -77,9 +69,8 @@ The underwater world features interconnected exploration areas:
 2. Wreck Exterior
 3. Flooded Main Corridor
 4. Crew Quarters
-5. Captain's Cabin
-6. Treasure Chamber
-7. Escape Route
+5. Treasure Chamber
+6. Escape Route
 
 ## Game Controls
 
@@ -172,6 +163,4 @@ Developed collaboratively by:
 | Development Status | Playable Prototype |
 | Team Size | 3 Members |
 
-
-### Enter the Depths. Uncover the Forgotten. Escape the Curse.
 
