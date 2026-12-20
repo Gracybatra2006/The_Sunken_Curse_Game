@@ -138,24 +138,6 @@ TheSunkenCurse/
 6. Open the main game scene.
 7. Press Play to start your adventure.
 
-### Windows Build
-
-A standalone Windows build can be generated through Unity's Build Profiles.
-
-A downloadable Windows release can be added to the GitHub Releases section once the executable and its supporting files have been packaged.
-
-## Game Screenshots
-
-Gameplay screenshots and previews will be added here.
-
-Suggested screenshots:
-- Main Menu
-- Helicopter Introduction
-- Underwater Exploration
-- Guardian Encounter
-- Treasure Chamber
-- Victory Screen
-
 ## Future Improvements
 
 - Enhanced underwater animations and visual effects.
